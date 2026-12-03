@@ -149,6 +149,7 @@ GameObject:
   - component: {fileID: 5886732646303564044}
   - component: {fileID: 6550223276092402802}
   - component: {fileID: 7043852795529294763}
+  - component: {fileID: 5437198161122325778}
   m_Layer: 5
   m_Name: AutofillWord
   m_TagString: Untagged
@@ -257,4 +258,29 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6550223276092402802}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 5437198161122325778}
+        m_TargetAssemblyTypeName: AutoFillWord, Assembly-CSharp
+        m_MethodName: OnWordClicked
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &5437198161122325778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7114339919641205588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5981eafdee3f5e24ebe419f598aec5d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_text: {fileID: 4690899684298138946}
