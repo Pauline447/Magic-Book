@@ -7,10 +7,13 @@ public class PlayerController : MonoBehaviour
     private PlayerInput m_playerInput;
 
     private InputAction m_interactAction; //click screen
+    private InputAction m_enterAction; //click screen
     private InputAction m_positionAction; //mouse position
 
     public event Action OnInteract;
     public event Action OnInteractionStopped;
+    public event Action OnEnter;
+    public event Action OnEnterStopped;
 
     #region Singelton
     private static PlayerController instance;
@@ -40,16 +43,23 @@ public class PlayerController : MonoBehaviour
         m_playerInput = GetComponent<PlayerInput>();
         m_positionAction = m_playerInput.actions["Position"];
         m_interactAction = m_playerInput.actions["Interact"];
+        m_enterAction = m_playerInput.actions["Enter"];
     }
     private void OnEnable()
     {
         m_interactAction.performed += InteractionEvent;
         m_interactAction.canceled += InteractionStoppedEvent;
+
+        m_enterAction.performed += EnterEvent;
+        m_enterAction.canceled += EnterStoppedEvent;
     }
     private void OnDisable()
     {
         m_interactAction.performed -= InteractionEvent;
         m_interactAction.canceled -= InteractionStoppedEvent;
+
+        m_enterAction.performed -= EnterEvent;
+        m_enterAction.canceled -= EnterStoppedEvent;
     }
 
     private void InteractionEvent(InputAction.CallbackContext context)
@@ -60,6 +70,16 @@ public class PlayerController : MonoBehaviour
     {
         OnInteractionStopped?.Invoke();
     }
+    private void EnterEvent(InputAction.CallbackContext context)
+    {
+        OnEnter?.Invoke();
+    }
+    private void EnterStoppedEvent(InputAction.CallbackContext context)
+    {
+        OnEnterStopped?.Invoke();
+    }
+
+
     public Vector2 GetPlayerActionValue()
     {
         return m_positionAction.ReadValue<Vector2>();
