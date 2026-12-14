@@ -8,12 +8,16 @@ public class PlayerController : MonoBehaviour
 
     private InputAction m_interactAction; //click screen
     private InputAction m_enterAction; //click screen
+    private InputAction m_downAction; //mouse position
+    private InputAction m_upAction; //mouse position
     private InputAction m_positionAction; //mouse position
 
     public event Action OnInteract;
     public event Action OnInteractionStopped;
     public event Action OnEnter;
     public event Action OnEnterStopped;
+    public event Action OnDown;
+    public event Action OnUp;
 
     #region Singelton
     private static PlayerController instance;
@@ -44,6 +48,8 @@ public class PlayerController : MonoBehaviour
         m_positionAction = m_playerInput.actions["Position"];
         m_interactAction = m_playerInput.actions["Interact"];
         m_enterAction = m_playerInput.actions["Enter"];
+        m_downAction = m_playerInput.actions["Down"];
+        m_upAction = m_playerInput.actions["Up"];
     }
     private void OnEnable()
     {
@@ -52,6 +58,10 @@ public class PlayerController : MonoBehaviour
 
         m_enterAction.performed += EnterEvent;
         m_enterAction.canceled += EnterStoppedEvent;
+        
+        m_downAction.performed += DownEvent;
+
+        m_upAction.performed += UpEvent;
     }
     private void OnDisable()
     {
@@ -60,6 +70,10 @@ public class PlayerController : MonoBehaviour
 
         m_enterAction.performed -= EnterEvent;
         m_enterAction.canceled -= EnterStoppedEvent;
+
+        m_downAction.performed -= DownEvent;
+
+        m_upAction.performed -= UpEvent;
     }
 
     private void InteractionEvent(InputAction.CallbackContext context)
@@ -78,7 +92,14 @@ public class PlayerController : MonoBehaviour
     {
         OnEnterStopped?.Invoke();
     }
-
+    private void DownEvent(InputAction.CallbackContext context)
+    {
+        OnDown?.Invoke();
+    }
+    private void UpEvent(InputAction.CallbackContext context)
+    {
+        OnUp?.Invoke();
+    }
 
     public Vector2 GetPlayerActionValue()
     {

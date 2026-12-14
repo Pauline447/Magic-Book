@@ -5,6 +5,9 @@ using System.Linq;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+using UnityEngine.Windows;
 
 public class InputPublicationManager : MonoBehaviour
 {
@@ -20,6 +23,8 @@ public class InputPublicationManager : MonoBehaviour
     private Transform m_parentAutoFill;
 
     private bool m_once = false;
+    private bool m_enteredSelection = false;
+    private Button m_currentlySelectedButton;
 
     private void Start()
     {
@@ -30,7 +35,10 @@ public class InputPublicationManager : MonoBehaviour
 
     private void OnEnable()
     {
+        PlayerController.Instance.OnInteract += Interact;
         PlayerController.Instance.OnEnter += EnterEntry;
+        PlayerController.Instance.OnDown += NavigateDown;
+        PlayerController.Instance.OnUp += NavigateUp;
     }
 
     void ReadCSV()
@@ -44,7 +52,7 @@ public class InputPublicationManager : MonoBehaviour
             word.StartsWith(input, StringComparison.OrdinalIgnoreCase));
 
         m_autoFill.GetComponent<AutofillManager>().ClearWords();
-        
+
         foreach (string word in results)
         {
             InstanciateWords(word);
@@ -75,19 +83,95 @@ public class InputPublicationManager : MonoBehaviour
     {
         m_tag = Instantiate(m_tagPrefab, m_parentTag);
         m_tag.GetComponent<TextMeshProUGUI>().text = text;
+        GetComponentInChildren<TMP_InputField>().text = "";
+        //Destory Autofill
+        Destroy(m_autoFill);
+        m_once = false;
     }
 
     public void OnDeselect()
     {
+        return; //TESTING
+        Debug.Log("Deselect");
+        if (!m_once) return;
+        //GetComponentInChildren<TMP_InputField>().text = ""; commented out so player doesn't loose process
+        Destroy(m_autoFill);
         m_once = false;
     }
 
     private void EnterEntry()
     {
+        if (m_enteredSelection) 
+        {
+            m_currentlySelectedButton.onClick.Invoke();
+            return;
+        };
+
         //Instanciate Tag with current Text
         if (GetComponentInChildren<TMP_InputField>().text == "") return;
 
         InstanciateTag(GetComponentInChildren<TMP_InputField>().text);
         GetComponentInChildren<TMP_InputField>().text = "";
+        Destroy(m_autoFill);
+        m_once = false;
+    }
+
+    private int currentSelection = 0;
+    private void NavigateDown()
+    {
+        if (m_autoFill == null) return;
+
+        List<GameObject> buttons = m_autoFill.GetComponent<AutofillManager>().PrefabsSuggestions;
+
+        if (buttons.Count == 0) return;
+
+        if (!m_enteredSelection)
+        {
+            //check List of buttons if at least one there -> select that button
+            
+
+            EventSystem.current.sendNavigationEvents = false;
+            currentSelection = 0;
+            buttons[currentSelection].GetComponent<Button>().Select();
+            m_currentlySelectedButton = buttons[currentSelection].GetComponent<Button>();
+            m_enteredSelection = true;
+        }
+        else
+        {
+            if (buttons.Count > currentSelection+1)
+            {
+                currentSelection++;
+                buttons[currentSelection].GetComponent<Button>().Select();
+                m_currentlySelectedButton = buttons[currentSelection].GetComponent<Button>();
+            }
+        }
+        
+    }
+
+    private void NavigateUp()
+    {
+        if (!m_enteredSelection) return;
+
+        if (m_autoFill == null) return;
+
+        List<GameObject> buttons = m_autoFill.GetComponent<AutofillManager>().PrefabsSuggestions;
+
+        if (buttons.Count == 0) return;
+
+        if (currentSelection !=0)
+        {
+            currentSelection--;
+            buttons[currentSelection].GetComponent<Button>().Select();
+            m_currentlySelectedButton = buttons[currentSelection].GetComponent<Button>();
+        }
+    }
+    private void Interact()
+    {
+        if(m_enteredSelection)
+        {
+            EventSystem.current.SetSelectedGameObject(null);
+            m_currentlySelectedButton = null;
+            m_enteredSelection =false;
+        }
     }
 }
