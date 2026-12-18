@@ -513,9 +513,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_intoText:
-  - Intro
-  - Text
-  - End
+  - You are a historian.
+  - Historians are highly renowned in this world.
+  - The task of a historian is writing down the right- and wrong doings of even the
+    most influential kingdoms.
+  - "They therefore hold a special position which even a king can\u2019t touch."
+  - Historians regularly publish texts about any relevant stories - disclosing any
+    inconsistencies, doubts and their professional opinion about the stories that
+    are being told throughout the kingdoms.
+  - As a historian you will have to be careful what you write - as it might have
+    an impact on the future of the involved kingdoms.
+  - You are responsible for writing about a kingdom where sickness had spread but
+    the kingdom was able to overcome it.
+  - The basis for your publication is the storybook that was written by the princess
+    of the kingdom - someone who first-hand experienced the sickness.
   m_intoTextfield: {fileID: 1902627754}
   m_openBookButton: {fileID: 882059053}
   m_skipButton: {fileID: 1698859807}

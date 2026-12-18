@@ -7,6 +7,7 @@ public class BookPageManager : MonoBehaviour
     [SerializeField] private Transform m_parentPage;
     [SerializeField] List<GameObject> m_prefabPages;
     [SerializeField] private GameObject m_publication;
+    [SerializeField] private GameObject m_arrowLeft;
     private GameObject m_currentPageObj;
     private int m_currentPageIndex = 0;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -23,6 +24,15 @@ public class BookPageManager : MonoBehaviour
         }
         m_currentPageObj = Instantiate(m_prefabPages[pageIndex], m_parentPage);
         m_currentPageIndex = pageIndex;
+
+        if(m_currentPageIndex ==0)
+        {
+            m_arrowLeft.SetActive(false);
+        }
+        else
+        {
+            m_arrowLeft.SetActive(true);
+        }
     }
 
     public void NextPage()

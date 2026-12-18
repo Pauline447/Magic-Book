@@ -7,9 +7,10 @@ public class PlayerController : MonoBehaviour
     private PlayerInput m_playerInput;
 
     private InputAction m_interactAction; //click screen
-    private InputAction m_enterAction; //click screen
-    private InputAction m_downAction; //mouse position
-    private InputAction m_upAction; //mouse position
+    private InputAction m_enterAction; 
+    private InputAction m_downAction;
+    private InputAction m_upAction;
+    private InputAction m_escAction;
     private InputAction m_positionAction; //mouse position
 
     public event Action OnInteract;
@@ -17,6 +18,7 @@ public class PlayerController : MonoBehaviour
     public event Action OnEnter;
     public event Action OnEnterStopped;
     public event Action OnDown;
+    public event Action OnEsc;
     public event Action OnUp;
 
     #region Singelton
@@ -50,6 +52,7 @@ public class PlayerController : MonoBehaviour
         m_enterAction = m_playerInput.actions["Enter"];
         m_downAction = m_playerInput.actions["Down"];
         m_upAction = m_playerInput.actions["Up"];
+        m_escAction = m_playerInput.actions["Esc"];
     }
     private void OnEnable()
     {
@@ -62,6 +65,8 @@ public class PlayerController : MonoBehaviour
         m_downAction.performed += DownEvent;
 
         m_upAction.performed += UpEvent;
+
+        m_escAction.performed += EscEvent;
     }
     private void OnDisable()
     {
@@ -74,6 +79,8 @@ public class PlayerController : MonoBehaviour
         m_downAction.performed -= DownEvent;
 
         m_upAction.performed -= UpEvent;
+
+        m_escAction.performed -= EscEvent;
     }
 
     private void InteractionEvent(InputAction.CallbackContext context)
@@ -101,6 +108,10 @@ public class PlayerController : MonoBehaviour
         OnUp?.Invoke();
     }
 
+    private void EscEvent(InputAction.CallbackContext context)
+    {
+        OnEsc?.Invoke();
+    }
     public Vector2 GetPlayerActionValue()
     {
         return m_positionAction.ReadValue<Vector2>();

@@ -44,6 +44,10 @@ public class IntroManager : MonoBehaviour
                 m_textInt++;
                 m_typeDialogueRoutine = StartCoroutine(TypeDialogueText(m_intoText[m_textInt]));
             }
+            else
+            {     
+                Skip();
+            }
         }
         else
         {
@@ -73,11 +77,9 @@ public class IntroManager : MonoBehaviour
         
 
         int totalVisibleCharacters = m_intoTextfield.textInfo.characterCount;
-
+          
         for (int i = 0; i < totalVisibleCharacters; i++)
         {
-
-            
             m_intoTextfield.maxVisibleCharacters = i + 1;
 
             yield return new WaitForSeconds(MAX_TYPE_TIME / m_textSpeed);
@@ -91,6 +93,18 @@ public class IntroManager : MonoBehaviour
         m_isTyping = false;
     }
    
+    private void Skip()
+    {
+        if(m_typeDialogueRoutine != null)
+            StopCoroutine(m_typeDialogueRoutine);
+
+        int totalVisibleCharacters = m_intoTextfield.textInfo.characterCount;
+        m_intoTextfield.maxVisibleCharacters = totalVisibleCharacters;
+
+        m_isTyping = false;
+    }
+
+
     public void OpenBook(int index)
     {
         SceneManager.LoadScene(index);

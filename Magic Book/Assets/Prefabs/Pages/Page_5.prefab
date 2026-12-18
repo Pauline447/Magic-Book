@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2599663186288067918
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1278828260259422661, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1321233087127658999, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: d89b61ec387194641a012c69b9878534, type: 3}
+    - target: {fileID: 2187208144933235877, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_Name
+      value: Page_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3702542618128811528, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_text
+      value: 'Realizing the urgency, the king called out for help. Neighbouring kingdoms
+        sent their bravest and smartest Court Mages to join the research.
+
+'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3702542618128811528, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_margin.w
+      value: -187.14423
+      objectReference: {fileID: 0}
+    - target: {fileID: 3702542618128811528, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_margin.x
+      value: -102.797485
+      objectReference: {fileID: 0}
+    - target: {fileID: 3702542618128811528, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_margin.z
+      value: -213.50244
+      objectReference: {fileID: 0}
+    - target: {fileID: 6363984229102569468, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7370346171569081580, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 539
+      objectReference: {fileID: 0}
+    - target: {fileID: 7370346171569081580, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -214
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}

@@ -88,13 +88,76 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1321233087127658999, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 43c5ecfb5fa9db448b81a9f0bafce161, type: 3}
+    - target: {fileID: 1655369485396599301, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2187208144933235877, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
       propertyPath: m_Name
       value: Page_1
       objectReference: {fileID: 0}
     - target: {fileID: 3702542618128811528, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
       propertyPath: m_text
+      value: "There once was a prosperous kingdom offering all in need shelter and
+        protection. It was well guarded, it\u2019s sturdy walls keeping out any danger
+        that dared to approach. Townsfolk murmured that nothing could make this kingdom
+        fall."
+      objectReference: {fileID: 0}
+    - target: {fileID: 3702542618128811528, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_margin.w
+      value: -206.42462
+      objectReference: {fileID: 0}
+    - target: {fileID: 3702542618128811528, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_margin.z
+      value: -452.313
+      objectReference: {fileID: 0}
+    - target: {fileID: 4082141274588434908, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4082141274588434908, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4281017483791919482, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4281017483791919482, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4281017483791919482, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4281017483791919482, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5359340201396561177, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5453351644000504309, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: ddd3b7d478aab5846b00db02f98198f2, type: 3}
+    - target: {fileID: 6363984229102569468, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7370346171569081580, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -653
+      objectReference: {fileID: 0}
+    - target: {fileID: 7370346171569081580, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 291
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

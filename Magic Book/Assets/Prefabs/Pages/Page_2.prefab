@@ -88,13 +88,38 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1321233087127658999, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: aa9802a848dc4c643af8bfa1e690552e, type: 3}
     - target: {fileID: 2187208144933235877, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
       propertyPath: m_Name
       value: Page_2
       objectReference: {fileID: 0}
     - target: {fileID: 3702542618128811528, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
       propertyPath: m_text
-      value: 2
+      value: However, one fateful night, a citizen fell into deep slumber. A mysterious
+        sickness that even the wisest of the kingdom seemed unable to solve.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3702542618128811528, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_margin.w
+      value: -142.40576
+      objectReference: {fileID: 0}
+    - target: {fileID: 3702542618128811528, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_margin.z
+      value: -340.385
+      objectReference: {fileID: 0}
+    - target: {fileID: 6363984229102569468, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7370346171569081580, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -623
+      objectReference: {fileID: 0}
+    - target: {fileID: 7370346171569081580, guid: 80a9912489b64234ca6922ebd33470ee, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 293
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
