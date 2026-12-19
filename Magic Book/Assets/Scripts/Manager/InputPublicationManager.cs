@@ -25,6 +25,7 @@ public class InputPublicationManager : MonoBehaviour
     private bool m_once = false;
     private bool m_enteredSelection = false;
     private Button m_currentlySelectedButton;
+    private int currentSelection = 0;
 
     private void Start()
     {
@@ -91,13 +92,26 @@ public class InputPublicationManager : MonoBehaviour
 
     public void OnDeselect()
     {
-        return; //TESTING
-        Debug.Log("Deselect");
-        if (!m_once) return;
+        if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
+        {
+            return;
+        }
+
         //GetComponentInChildren<TMP_InputField>().text = ""; commented out so player doesn't loose process
         Destroy(m_autoFill);
+        UnlockScrollView();
         m_once = false;
     }
+
+    public void LockScrollView() //Event when entering interaction window
+    {
+        PublicationManager.Instance.StopScrolling();
+    }
+    public void UnlockScrollView() //Event when exiting interaction window
+    {
+        PublicationManager.Instance.StartScrolling();
+    }
+
 
     private void EnterEntry()
     {
@@ -116,7 +130,6 @@ public class InputPublicationManager : MonoBehaviour
         m_once = false;
     }
 
-    private int currentSelection = 0;
     private void NavigateDown()
     {
         if (m_autoFill == null) return;

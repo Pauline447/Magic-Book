@@ -1,8 +1,10 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PublicationManager : MonoBehaviour
 {
     [SerializeField] private Transform m_parentAutofill;
+    [SerializeField] private ScrollRect m_scrollableWindow;
     private static PublicationManager instance;
     public Transform ParentAutofill { get => m_parentAutofill; set => m_parentAutofill = value; }
     public static PublicationManager Instance
@@ -27,4 +29,12 @@ public class PublicationManager : MonoBehaviour
         instance = this;
     }
 
+    public void StopScrolling()
+    {
+        m_scrollableWindow.vertical = false;
+    }
+    public void StartScrolling()
+    {
+        m_scrollableWindow.vertical = true;
+    }
 }
