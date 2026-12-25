@@ -22,11 +22,12 @@ public class AutofillManager : MonoBehaviour
     {
         PrefabsSuggestions = new List<GameObject>();
     }
-    public void InstanciateWords(string input)
+    public void InstanciateWords(string input, int id)
     {
         m_word = Instantiate(m_wordPrefab, m_wordParent);
         m_word.GetComponentInChildren<TextMeshProUGUI>().text = input;
         m_word.GetComponent<AutoFillWord>().CurrentInputPublicationManager = CurrentInputPublicationManager;
+        m_word.GetComponent<AutoFillWord>().WordId = id;
         PrefabsSuggestions.Add(m_word);
     }
 
